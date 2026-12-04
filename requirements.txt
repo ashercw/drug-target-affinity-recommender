@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+scikit-learn==1.9.1   # the saved .joblib models were made with this version
+matplotlib
+seaborn
+rdkit                 # drug fingerprints from SMILES (cold-target models)

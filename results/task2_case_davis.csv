@@ -1,0 +1,4 @@
+dataset,ligand_id,reason,n_test_targets,mse,ci,rank_of_true_best,hit@1,hit@5
+davis,10127622,suggested example,72,0.06981798180548915,0.89568345323741,16,0.0,0.0
+davis,11338033,suggested example,65,0.32125741291184057,0.9703703703703704,7,0.0,0.0
+davis,44259,suggested example,73,0.8519652440447499,0.7840429612581512,12,0.0,0.0

@@ -1,0 +1,3 @@
+kind,total_pairs,train_pairs,train_frac,val_pairs,val_frac,test_pairs,test_frac,val_ligands_not_in_train,val_targets_not_in_train,test_ligands_not_in_train,test_targets_not_in_train
+davis-warm,30056,21039,0.6999933457545914,4508,0.14998669150918287,4509,0.1500199627362257,0,0,0,0
+kiba-warm,118254,82778,0.7000016912747138,17738,0.14999915436264313,17738,0.14999915436264313,0,0,0,0

@@ -1,0 +1,3 @@
+kind,total_pairs,train_pairs,train_frac,val_pairs,val_frac,test_pairs,test_frac,val_ligands_not_in_train,val_targets_not_in_train,test_ligands_not_in_train,test_targets_not_in_train,ligands_with_no_train_pair,unique_sequences,train_sequences,val_sequences,test_sequences
+davis-cold,30056,21624,0.7194570135746606,4420,0.14705882352941177,4012,0.1334841628959276,0,65,0,59,0,379,265,57,57
+kiba-cold,118254,80954,0.6845772658852978,18988,0.1605696213235916,18312,0.15485311279111066,0,34,0,35,0,229,160,34,35

@@ -1,0 +1,13 @@
+,DAVIS,KIBA
+ligand IDs,68,2111
+target IDs,442,229
+observed pairs,30056,118254
+density,1.0,0.2446200914734423
+score,pKd,KIBA score
+label construction,single assay type (Kd),"composite of Ki, Kd, IC50"
+score min,5.0,0.0
+score median,5.0,11.500000437
+score max,10.795880017344075,17.200179498
+censored share,0.6964000532339633,0.0
+unique isomeric SMILES,68,2111
+unique sequences,379,229

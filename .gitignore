@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Large raw data is not committed; keep only what the pipeline needs.
+data/processed/*_pairs_by_sequence.csv
+.DS_Store
+.venv/
+*.zip

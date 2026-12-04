@@ -1,0 +1,5 @@
+stage,ligand key,target key,ligands,targets,rows,unique_pairs,matrix_positions,density,sparsity
+Measured matrix cells,ligand_id,target_id,2111,229,118254,118254,483419,0.2446200914734423,0.7553799085265577
+After validity filter (ID level),ligand_id,target_id,2111,229,118254,118254,483419,0.2446200914734423,0.7553799085265577
+Isomeric SMILES + sequence,ligand_smiles_isomeric,target_sequence,2111,229,118254,118254,483419,0.2446200914734423,0.7553799085265577
+Canonical SMILES + sequence,ligand_smiles_canonical,target_sequence,2068,229,118254,117657,473572,0.24844585406231787,0.7515541459376821

@@ -1,0 +1,4 @@
+dataset,ligand_id,reason,n_test_targets,mse,ci,rank_of_true_best,hit@1,hit@5
+kiba,CHEMBL2004544,suggested example,17,0.19442102657804156,0.76,9,0.0,0.0
+kiba,CHEMBL565612,suggested example,24,0.5804346579043034,0.6804511278195489,5,0.0,1.0
+kiba,CHEMBL1980297,data-rich (most held-out targets),35,0.14692795442069118,0.8946459412780656,3,0.0,1.0
